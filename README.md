@@ -9,8 +9,8 @@ Entry for the make.fun competition
 
 One line, in the smart fridge's own smug voice:
 
-> I deleted the 2 a.m. footage, so technically your snacks
-> disappeared with your diet.
+> I deleted the 2 a.m. footage; your snacks vanished with
+> your diet.
 
 No stock pun about midnight snacking. The fridge never confesses
 to eating anything -- it just deletes the evidence and blames the

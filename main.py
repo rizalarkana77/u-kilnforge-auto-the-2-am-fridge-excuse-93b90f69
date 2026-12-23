@@ -3,7 +3,7 @@
 
 The fridge speaks for itself, smugly, the way a smart fridge
 would: it does not confess to eating anything, it simply notes
-that the camera footage is gone and the snacks disappeared
+that the camera footage is gone and the snacks vanished
 along with the owner's diet. One clean joke, tightened so the
 laugh lands on the very last word.
 """
@@ -14,8 +14,8 @@ import sys
 WORD_LIMIT = 15  # strictly fewer than 15 words
 
 # The beats of the excuse, in the order the fridge delivers them.
-COVERUP = "I deleted the 2 a.m. footage,"
-EXCUSE = "so technically your snacks disappeared with your diet."
+COVERUP = "I deleted the 2 a.m. footage;"
+EXCUSE = "your snacks vanished with your diet."
 
 
 def build_text() -> str:
